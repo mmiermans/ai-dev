@@ -67,6 +67,11 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
+component-routing = [
+    "pyarrow==26.0.1",
+    "torch==2.15.0",
+    "transformers==5.24.1",
+]
 nlp = [
     "spacy==3.8.18",
 ]
